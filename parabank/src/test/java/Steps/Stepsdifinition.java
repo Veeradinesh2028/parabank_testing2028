@@ -13,7 +13,7 @@ public class Stepsdifinition extends BaseClass {
 	 
 parabank p;
  
-String username = "rehana123";
+String username = "veera123";
 String password = "Admin123";
  
 @Given("User launches the ParaBank application")
@@ -89,7 +89,7 @@ p = new parabank(driver);
  
 @When("User enters the registered username and password")
 public void user_enters_the_registered_username_and_password() {
-p.getLoginUsername().sendKeys("rehana123");
+p.getLoginUsername().sendKeys("veera123");
 p.getLoginPassword().sendKeys("Admin123");
 }
  
